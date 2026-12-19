@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    h1 { @apply text-3xl; }
+    h2 { @apply text-xl; }
+}
+
+@layer components {
+    .btn { @apply px-10 py-2 font-bold tracking-widest uppercase border-2 border-black hover:bg-black hover:text-white duration-200; }
+    .skillitem { @apply md:w-10 w-6 duration-300 hover:scale-125 m-5; }
+    .skillgrid { @apply flex max-w-4xl items-center mx-auto mb-6 justify-between md:flex-row; }
+}

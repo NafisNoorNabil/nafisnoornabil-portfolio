@@ -1,0 +1,135 @@
+
+[
+    {
+        "id": "ecommerce-revenue-analysis",
+        "title": "E-commerce Revenue Leakage & Customer Retention Analysis",
+        "category": "Data Analytics",
+        "description": "Identifying revenue leakage, analyzing customer purchasing behaviour and uncovering opportunities to improve customer retention.",
+        "technologies": ["Python", "SQL", "Power BI", "Pandas"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "canadian-job-market",
+        "title": "Canadian Job Market Analysis",
+        "category": "Data Analytics",
+        "description": "Analyzing Canadian job market trends and presenting employment insights through data visualizations and an analytical dashboard.",
+        "technologies": ["Python", "Pandas", "Data Visualization"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "credit-card-fraud",
+        "title": "Credit Card Fraud Detection",
+        "category": "Machine Learning",
+        "description": "Comparing machine learning models to detect fraudulent transactions while addressing class imbalance using SMOTE and class weighting.",
+        "technologies": ["Python", "Scikit-learn", "Pandas", "SMOTE"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "retinal-disease-classification",
+        "title": "Few-Shot Retinal Disease Classification",
+        "category": "Deep Learning",
+        "description": "Exploring prototypical networks and CNN architectures for retinal disease classification using limited training examples.",
+        "technologies": ["Python", "CNN", "ProtoNet", "Deep Learning"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "bangla-sentiment-analysis",
+        "title": "Bangla Sentiment Analysis",
+        "category": "NLP",
+        "description": "Exploring transformer-based language models for sentiment classification of Bengali text.",
+        "technologies": ["Python", "BanglaBERT", "NLP"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "techpulse",
+        "title": "TechPulse",
+        "category": "Software Engineering",
+        "description": "A computer hardware search and comparison system incorporating web crawling, search algorithms, spell checking and input validation.",
+        "technologies": ["Java", "Algorithms", "Data Structures", "Selenium"],
+        "image": null,
+        "github": null,
+        "caseStudy": null,
+        "featured": true
+    },
+    {
+        "id": "serenespace-mental-health-care-app",
+        "title": "SereneSpace: Mental Health Care App",
+        "category": "Web Development",
+        "description": "A mental health support website featuring a questionnaire-based self-assessment system.",
+        "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+        "image": "assets/images/projects/mental.png",
+        "github": null,
+        "caseStudy": null,
+        "featured": false
+    },
+    {
+        "id": "blood-donation-app",
+        "title": "Blood Donation App",
+        "category": "Web Development",
+        "description": "A blood donation management system connecting blood donors and recipients.",
+        "technologies": ["HTML", "CSS", "PHP", "MySQL"],
+        "image": "assets/images/projects/blood.PNG",
+        "github": null,
+        "caseStudy": null,
+        "featured": false
+    },
+    {
+        "id": "jobsphere-job-portal-app",
+        "title": "JobSphere: Job Portal App",
+        "category": "Web Development",
+        "description": "A job portal connecting employers with potential candidates and enabling job seekers to explore opportunities.",
+        "technologies": ["JavaScript", "MongoDB", "Express", "React", "Node.js"],
+        "image": "assets/images/projects/job.png",
+        "github": null,
+        "caseStudy": null,
+        "featured": false
+    },
+    {
+        "id": "portfolio",
+        "title": "Personal Portfolio",
+        "category": "Web Development",
+        "description": "A responsive personal portfolio showcasing my professional experience, projects, technical skills and artwork.",
+        "technologies": ["HTML", "CSS", "JavaScript", "Tailwind CSS"],
+        "image": "assets/images/projects/portfolio.png",
+        "github": "https://github.com/NafisNoorNabil/nafisnoornabil-portfolio",
+        "caseStudy": null,
+        "featured": false
+    },
+    {
+        "id": "clothing-store",
+        "title": "Clothing Store",
+        "category": "Web Development",
+        "description": "An online clothing store featuring user accounts, product browsing and shopping functionality.",
+        "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+        "image": "assets/images/projects/clothing.png",
+        "github": null,
+        "caseStudy": null,
+        "featured": false
+    },
+    {
+        "id": "car-mechanic",
+        "title": "Car Mechanic",
+        "category": "Web Development",
+        "description": "A vehicle servicing platform allowing users to book mechanics based on availability.",
+        "technologies": ["HTML", "CSS", "PHP", "MySQL"],
+        "image": "assets/images/projects/car.png",
+        "github": null,
+        "caseStudy": null,
+        "featured": false
+    }
+]

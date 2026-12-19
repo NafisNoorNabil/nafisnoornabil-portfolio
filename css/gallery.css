@@ -1,33 +1,8 @@
-#preloader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgb(0, 0, 0);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
-    transition: opacity 0.5s ease-out;
-  }
-  
-  .spinner {
-    border: 16px solid #680ef8;
-    border-top: 16px solid #000000;
-    border-radius: 50%;
-    width: 100px;
-    height: 100px;
-    animation: spin 1s linear infinite;
-  }
-  
-  @keyframes spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
-  }
-  
-  /* Hide the content until it's ready to be displayed */
-  #content {
-    display: none;
-  }
-  
+/* Temporary gallery layout; the full gallery redesign is a later phase. */
+.legacy-gallery { background: #0e1118; color: white; }
+.gallery-heading { margin: 48px 0 32px; text-align: center; }
+.artwork-grid { columns: 3; column-gap: 24px; }
+.artwork-grid img { width: 100%; height: auto; margin-bottom: 24px; break-inside: avoid; border-radius: 4px; transition: transform var(--transition); }
+.artwork-grid img:hover { transform: scale(1.02); }
+@media (max-width: 767px) { .artwork-grid { columns: 2; column-gap: 16px; } }
+@media (max-width: 420px) { .artwork-grid { columns: 1; } }

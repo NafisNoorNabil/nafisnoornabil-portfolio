@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth scrollbar-thin h-32 scrollbar-thumb-slate-600 scrollbar-track-slate-800 overflow-y-scroll">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nafis Noor Nabil</title>
 
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/output.css">
+  <link rel="stylesheet" href="css/custom.css">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,544 +16,927 @@
     href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
     rel="stylesheet">
 
-  <script src="js/script.js" defer></script>
+  <script src="js/main.js" defer></script>
+<script src="js/projects.js" defer></script>
 </head>
 
-<body>
-  <div id="preloader"></div>
+<body class="has-site-nav">
+
+  <!-- Shared navigation: deliberately uses plain HTML, CSS and JavaScript. -->
+  <header class="site-header" id="site-header">
+    <nav class="site-nav v2-container" aria-label="Main navigation">
+      <a href="#top" class="site-brand" aria-label="Nafis Noor Nabil — Home">NN<span>.</span></a>
+      <button class="site-menu-toggle" id="menu-btn" type="button" aria-label="Open navigation" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="site-menu" id="menu">
+        <a class="site-nav-link" href="#top" aria-current="location">Home</a>
+        <a class="site-nav-link" href="#about">About</a>
+        <a class="site-nav-link" href="#tabs">Experience</a>
+        <a class="site-nav-link" href="#skills">Skills</a>
+        <a class="site-nav-link" href="#projects">Projects</a>
+        <a class="site-nav-link" href="#contact">Contact</a>
+        <a class="v2-button site-resume" href="assets/documents/resume.pdf"   target="_blank" download="Nafis-Noor-Nabil-Resume.pdf">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Resume
+        </a>
+      </div>
+    </nav>
+  </header>
 
   <div id="content">
 
-    <!-- ============================== -->
-    <!-- HERO / TOP SECTION             -->
-    <!-- ============================== -->
-    <section id="top" class="h-screen">
+<!-- HERO SECTION -->
 
-      <!-- Navbar -->
-      <nav class="flex flex-col md:flex-row items-center top-0 md:justify-center text-gray-400 py-8 md:py-4 bg-black shadow-2xl">
-        <p class="absolute top-2 md:top-2 md:left-20 left-10 text-xl p-2 md:p-3 border-2 text-white border-white font-nunito hover:border-violet-800 duration-200">
-          N
-        </p>
+<section id="top" tabindex="-1" class="portfolio-hero">
 
-        <div class="hidden text-lg font-nunito md:flex md:space-x-10">
-          <div class="group">
-            <a href="#about" class="navtext">About</a>
-            <div class="navbottom"></div>
-          </div>
-          <div class="group">
-            <a href="#skills" class="navtext">Skills</a>
-            <div class="navbottom"></div>
-          </div>
-          <div class="group">
-            <a href="#projects" class="navtext">Projects</a>
-            <div class="navbottom"></div>
-          </div>
-          <div class="group">
-            <a href="#artwork" class="navtext">Artwork</a>
-            <div class="navbottom"></div>
-          </div>
-          <div class="group">
-            <a href="#contact" class="navtext">Contact</a>
-            <div class="navbottom"></div>
-          </div>
-        </div>
+  <div class="v2-container hero-container">
 
-        <!-- Hamburger (mobile) -->
-        <div class="md:hidden font-nunito absolute right-10">
-          <button id="menu-btn" type="button" class="z-40 block hamburger md:hidden focus:outline:none">
-            <span class="hamburger-top"></span>
-            <span class="hamburger-middle"></span>
-            <span class="hamburger-bottom"></span>
-          </button>
-        </div>
-      </nav>
+    <!-- Introduction -->
+    <div class="hero-content">
 
-      <!-- Mobile menu -->
-      <div id="menu" class="menu z-10 absolute top-0 bottom-0 left-0 hidden flex-col font-nunito w-full min-h-max space-y-5 text-base text-white uppercase bg-white">
-        <a href="#about" class="hover:text-violet-500 hover:px-5 duration-300">About</a>
-        <a href="#skills" class="hover:text-violet-500 hover:px-5 duration-300">Skills</a>
-        <a href="#projects" class="hover:text-violet-500 hover:px-5 duration-300">Projects</a>
-        <a href="#contact" class="hover:text-violet-500 hover:px-5 duration-300">Contact</a>
-      </div>
+      <p class="hero-greeting">Hello, I'm</p>
 
-      <!-- Hero content -->
-      <div class="pt-40 pb-40 section-container justify-between mx-auto items-center flex flex-col md:flex-row p-6 space-y-10 md:space-y-0">
-        <div class="w-4/5 md:text-left text-center space-y-3">
-          <h1 id="topname" class="drop-shadow-4xl md:text-6xl md:text-white text-4xl font-bold font-nunito uppercase"></h1>
+      <h1 class="v2-hero-title hero-name">
+        Nafis Noor Nabil
+      </h1>
 
-          <div class="flex md:space-x-7 md:flex-row flex-col items-center space-y-2 md:space-y-0">
-            <p class="text-black font-nunito text-lg tracking-wider drop-shadow-md font-semibold leading-7">
-              BUSINESS ANALYST | ARTIST | WEB DEVELOPER
-            </p>
-            <div class="box1">
-              <span></span>
-            </div>
-          </div>
-
-<p class="max-w-96 text-white md:text-slate-200 pt-3 font-nunito md:text-xl text-xl tracking-wider leading-8 text-justify">
-  Computer Science graduate from BRAC University with experience in business intelligence, backend development,
-  and data analysis. Currently pursuing a Master of Applied Computing at the University of Windsor, with a path toward machine learning engineering.
-</p>
-
-         <!-- <p class="max-w-96 text-white md:slate-200 pt-3 font-nunito md:text-xl text-xl tracking-wide leading-10">
-         Computer Science graduate from BRAC University with experience in business intelligence, backend development,
-and data analysis. Currently pursuing a Master of Applied Computing at the University of Windsor, with a path toward machine learning engineering.
-          </p> -->
-
-        </div>
-
-        <div class="w-1/2 flex">
-          <img src="./images/mypic.JPG"
-            class="border-2 border-yellow-300 hover:scale-105 duration-300 flex max-h-[400px] rounded-full">
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== -->
-    <!-- ABOUT                          -->
-    <!-- ============================== -->
-    <section id="about" class="bg-white">
-      <div class="relative section-container items-center flex space-y-10 md:space-y-0 flex-col font-nunito max-w-6xl mx-auto py-32 px-6 text-slate-600 md:flex-row md:px-0">
-
-        <div class="w-6/12">
-          <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-          <lottie-player src="https://assets8.lottiefiles.com/packages/lf20_xcpxkfnu.json" background="transparent"
-            speed="1" loop autoplay></lottie-player>
-        </div>
-
-        <div class="reveal md:absolute p-6 md:right-0 md:px-8 md:py-14 rounded-lg">
-          <div class="flex items-center mb-6 flex-col md:flex-row md:space-x-10">
-            <div class="box2">
-              <span></span>
-            </div>
-            <h2 class="max-w-lg mt-10 text-4xl text-center md:text-left md:text-5xl md:mt-0 uppercase">About Me</h2>
-          </div>
-
-          <p class="max-w-lg text-center text-lg md:text-left">
-            I am a student and an artist. Learning new skills genuinely excites me. 
-             I'm working toward establishing myself as a machine learning engineer, and I'm already building the skills to get there. 
-            My interests span several areas of Computer Science including machine learning, data analysis, and web development with programming as my core strength, particularly in Python.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== -->
-    <!-- SKILLS                         -->
-    <!-- ============================== -->
-    <section id="skills" class="bg-[#00363D] font-nunito pb-12 pt-10 px-6 md:px-0">
-      <h2 class="container mx-auto px-6 py-10 text-4xl text-center text-white tracking-wide">
-        My experience in technologies
+      <h2 class="hero-role">
+        Data Analytics | Machine Learning | Business Intelligence
       </h2>
 
-      <section>
-        <!-- Row 1 -->
-        <div class="skillgrid">
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/html.png" class="skillitem revealup" alt="HTML">
-            <p class="text-white text-xs md:text-base">HTML</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/css.png" class="skillitem revealup" alt="CSS">
-            <p class="text-white text-xs md:text-base">CSS</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/php.png" class="skillitem revealup" alt="PHP">
-            <p class="text-white text-xs md:text-base">PHP</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/laravel.png" class="skillitem revealup" alt="Laravel">
-            <p class="text-white text-xs md:text-base">Laravel</p>
-          </div>
-        </div>
+      <p class="hero-description">
+        Master of Applied Computing student at the University
+        of Windsor and former Business Intelligence Analyst
+        at Pathao. Passionate about solving real-world
+        problems through data and technology.
+      </p>
 
-        <!-- Row 2 -->
-        <div class="skillgrid">
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/tailwind.png" class="skillitem revealup" alt="Tailwind">
-            <p class="text-white text-xs md:text-base">Tailwind</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/python.svg" class="skillitem revealup" alt="Python">
-            <p class="text-white text-xs md:text-base">Python</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/figma.png" class="skillitem revealup md:w-8 md:h-11" alt="Figma">
-            <p class="text-white text-xs md:text-base">Figma</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/github.svg" class="skillitem revealup" alt="GitHub">
-            <p class="text-white text-xs md:text-base">GitHub</p>
-          </div>
-        </div>
+      <!-- Location -->
+      <p class="hero-location">
 
-        <!-- Row 3 -->
-        <div class="skillgrid">
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/mysql.svg" class="skillitem md:w-10 revealup" alt="MySQL">
-            <p class="text-white text-xs md:text-base">MySQL</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/js.svg" class="skillitem revealup" alt="JavaScript">
-            <p class="text-white text-xs md:text-base">JavaScript</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/react.png" class="skillitem revealup" alt="React">
-            <p class="text-white text-xs md:text-base">React</p>
-          </div>
-          <div class="flex flex-col justify-center items-center">
-            <img src="./images/skill/node.png" class="skillitem revealup" alt="Node.js">
-            <p class="text-white text-xs md:text-base">Node.js</p>
-          </div>
-        </div>
-      </section>
-    </section>
+        <svg width="18" height="18" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.8"
+          aria-hidden="true">
+          <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
 
-    <!-- ============================== -->
-    <!-- PROJECTS                       -->
-    <!-- ============================== -->
-    <section id="projects" class="bg-slate-100">
-      <div class="section-container mt-0 py-10 font-nunito my-20">
-        <h3 class="text-center text-4xl mb-6 font-bold tracking-wide text-gray-700 md:text-4xl">Projects</h3>
+        Windsor, Ontario, Canada
 
-        <!-- Row 1 -->
-        <div class="projecttab reveal">
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/mental.png" class="projectimage" alt="SereneSpace">
-            <h5 class="font-bold text-gray-700">SereneSpace: Mental Health Care App</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">
-              A mental health care website where users can perform a quick diagnose of their mental health issues
-              based on a Q&A form
-            </p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/html.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/css.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/js.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/php.png" class="w-10 h-5" alt="">
-              <img src="./images/skill/mysql.svg" class="w-10 h-5" alt="">
-            </div>
-          </div>
+      </p>
 
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/blood.PNG" class="projectimage" alt="Blood Donation App">
-            <h5 class="font-bold text-gray-700">Blood Donation App</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">
-              A blood banking system where people can donate & receive blood. User can also book donors ahead of
-              time
-            </p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/html.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/css.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/php.png" class="w-10 h-5" alt="">
-              <img src="./images/skill/mysql.svg" class="w-10 h-5" alt="">
-            </div>
-          </div>
+      <!-- Action buttons -->
+      <div class="v2-actions hero-actions">
 
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/job.png" class="projectimage" alt="JobSphere">
-            <h5 class="font-bold text-gray-700">JobSphere: Job Portal App</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">
-              A website where employers can recruit employees & job seekers apply for desired jobs
-            </p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/js.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/mongo.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/express.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/react.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/node.png" class="w-5 h-5" alt="">
-            </div>
-          </div>
-        </div>
+        <a href="#projects" class="v2-button">
+          Explore Projects &rarr;
+        </a>
 
-        <!-- Row 2 -->
-        <div class="projecttab mt-6 reveal">
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/portfolio.png" class="projectimage" alt="Portfolio">
-            <h5 class="font-bold text-gray-700">Portfolio</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">My portfolio website for showcasing my works</p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/html.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/css.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/js.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/php.png" class="w-10 h-5" alt="">
-              <img src="./images/skill/tailwind.png" class="w-8 h-4" alt="">
-            </div>
-          </div>
+        <a href="assets/documents/resume.pdf"
+          target="_blank"
+          class="v2-button v2-button-secondary"
+          download="Nafis-Noor-Nabil-Resume.pdf">
+          Download Resume
+        </a>
 
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/clothing.png" class="projectimage" alt="Clothing Store">
-            <h5 class="font-bold text-gray-700">Clothing Store</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">
-              An online clothing store where user can login, buy clothes according to their style
-            </p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/html.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/css.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/js.svg" class="w-5 h-5" alt="">
-              <img src="./images/skill/php.png" class="w-10 h-5" alt="">
-              <img src="./images/skill/mysql.svg" class="w-10 h-5" alt="">
-            </div>
-          </div>
-
-          <div class="flex flex-col items-center space-y-2 pb-6 pt-6 rounded-xl shadow-lg bg-white">
-            <img src="./images/car.png" class="projectimage" alt="Car Mechanic">
-            <h5 class="font-bold text-gray-700">Car Mechanic</h5>
-            <p class="max-w-sm px-6 pb-2 text-slate-500">
-              Users can book a car mechanic based on availability & timing for vehicle servicing
-            </p>
-            <div class="flex flex-row space-x-3">
-              <img src="./images/skill/html.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/css.png" class="w-5 h-5" alt="">
-              <img src="./images/skill/php.png" class="w-10 h-5" alt="">
-              <img src="./images/skill/mysql.svg" class="w-10 h-5" alt="">
-            </div>
-          </div>
-        </div>
       </div>
-    </section>
 
-    <!-- ============================== -->
-    <!-- EXPERIENCE / EDUCATION TABS    -->
-    <!-- ============================== -->
-    <section id="tabs">
-      <div class="font-nunito section-container relative mx-auto my-6 mb-32 mt-12 px-6">
+      <!-- Social links -->
+      <div class="hero-socials">
 
-        <!-- Tab headers -->
-        <div class="flex flex-col justify-center max-w-xl mx-auto mb-6 border-b md:space-x-10 md:flex-row">
-          <div class="flex justify-center text-center font-semibold text-gray-600 border-b md:border-b-0 duration-150 hover:text-black md:w-1/3 tab"
-            data-target="panel-1">
-            <div class="py-5 border-b-4 px-16 cursor-pointer border-violet-800" data-target="panel-1">Experience</div>
-          </div>
-          <div class="flex justify-center text-center font-semibold text-gray-600 border-b md:border-b-0 duration-150 hover:text-black md:w-1/3 tab"
-            data-target="panel-2">
-            <div class="py-5 cursor-pointer px-16" data-target="panel-2">Education</div>
-          </div>
+        <a href="https://github.com/NafisNoorNabil"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub">
+          <img src="assets/icons/socials/git.svg"
+            alt="" width="24" height="24">
+        </a>
+
+        <a href="https://www.linkedin.com/in/nafis-noor-nabil-8581a9204/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <img src="assets/icons/socials/linked.svg"
+            alt="" width="24" height="24">
+        </a>
+
+        <a href="#contact" aria-label="Contact me">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="1.8"
+            aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 6 9 7 9-7"/>
+          </svg>
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- Profile picture -->
+    <div class="hero-visual">
+
+      <div class="hero-photo-frame">
+
+        <img
+          src="assets/images/profile/mypic.JPG"
+          alt="Portrait of Nafis Noor Nabil"
+          class="hero-photo"
+          width="2250"
+          height="2282"
+          fetchpriority="high">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT ME SECTION -->
+
+<section id="about" tabindex="-1" class="portfolio-about v2-section">
+<!-- Two-column About Me layout -->
+
+<div class="about-layout">
+
+    <div class="about-visual reveal">
+
+        <img
+            src="assets/images/decorative/about-analytics.svg"
+            alt=""
+            class="about-illustration"
+            width="480"
+            height="440"
+            loading="lazy">
+
+    </div>
+
+    <div class="about-content reveal">
+
+        <!-- Heading -->
+
+        <div class="about-heading">
+
+            <p class="about-label">GET TO KNOW ME</p>
+
+            <h2 class="v2-heading">
+
+                <span class="about-glow-dot"
+                    aria-hidden="true"></span>
+
+                About Me
+
+            </h2>
+
         </div>
 
-        <!-- Tab panels -->
-        <div id="panels" class="container mx-auto">
+        <!-- Description -->
 
-          <!-- Panel 1: Experience -->
-          <div class="flex flex-col py-5 md:flex-row md:space-x-7 panel panel-1">
-            <div class="flex justify-center md:w-1/2">
-              <img src="images/job.svg" alt="" class="relative z-10 max-h-[276px]">
-            </div>
+        <div class="about-description">
 
-            <div class="flex flex-col space-y-10 md:w-2/3">
-              <div class="flex flex-col md:w-full space-y-3">
-                <div class="flex align-center text-center justify-between">
-                  <div class="flex text-left flex-col">
-                    <img src="./images/experience/pathao.png" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                    <h2 class="text-violet-900 font-semibold">Pathao Ltd.</h2>
-                    
-                    <p class="text-gray-500">Business Intelligence Analyst | Senior Executive</p>
-                  </div>
-                  <p class="text-md text-gray-500">2025-2026</p>
-                </div>
-                <p class="text-md text-left tracking-tight">
-                  Conducted data analysis using SQL (BigQuery), Excel, and Looker Studio to generate actionable
-                  insights on campaign performance, user behavior, and operations, directly supporting strategic
-                  decisions contributing to 15% year-on-year demand growth.
+            <p>
+                My background combines computer science,
+                business intelligence and software engineering.
+                I am currently pursuing a Master of Applied
+                Computing at the University of Windsor, with
+                a growing focus on machine learning and
+                artificial intelligence.
+            </p>
+
+            <p>
+                During my time at Pathao, I worked with
+                real-world business data to understand customer
+                behaviour, evaluate campaign performance and
+                support strategic decisions. My previous
+                experience in software engineering also gave
+                me a strong foundation in building technical
+                solutions.
+            </p>
+
+            <p>
+                I enjoy solving problems that have measurable
+                impact, exploring new technologies and
+                continuously improving my skills. Outside of
+                technology, I enjoy drawing and sketching.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+
+
+<!-- EXPERIENCE & EDUCATION -->
+
+<section id="tabs" tabindex="-1"
+    class="portfolio-journey v2-section">
+
+    <div class="v2-container">
+
+        <div class="journey-container revealup">
+
+            <!-- Section heading -->
+
+            <div class="journey-heading">
+
+                <p class="about-label">MY BACKGROUND</p>
+
+                <h2 class="v2-heading">My Journey</h2>
+
+                <p>
+                    Professional experience and academic background
                 </p>
-              </div>
 
-              <div class="flex flex-col md:w-full space-y-3">
-                <div class="flex align-center text-center justify-between">
-                  <div class="flex text-left flex-col">
-                    <img src="./images/experience/mediusware.ico" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                    <h2 class="text-violet-900 font-semibold">Mediusware Ltd.</h2>
-                    <p class="text-gray-500">Junior Software Engineer</p>
-                  </div>
-                  <p class="text-md text-gray-500">2024</p>
+            </div>
+
+            <!-- Slider navigation -->
+
+            <div class="journey-tabs"
+                role="tablist"
+                aria-label="Professional and academic background"
+                data-active="experience">
+
+                <button type="button"
+                    id="experience-tab"
+                    class="journey-tab"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="experience-panel">
+
+                    Experience
+
+                </button>
+
+                <button type="button"
+                    id="education-tab"
+                    class="journey-tab"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="education-panel"
+                    tabindex="-1">
+
+                    Education
+
+                </button>
+
+            </div>
+
+            <!-- Slider viewport -->
+
+            <div class="journey-viewport">
+
+                <div class="journey-track">
+
+                    <!-- EXPERIENCE PANEL -->
+
+                    <div class="journey-panel"
+                        id="experience-panel"
+                        role="tabpanel"
+                        aria-labelledby="experience-tab">
+
+                        <!-- Pathao -->
+
+                        <article class="journey-card">
+
+                            <img
+                                src="assets/images/experience/pathao.png"
+                                class="journey-logo"
+                                alt=""
+                                loading="lazy">
+
+                            <div class="journey-details">
+
+                                <div class="journey-card-header">
+
+                                    <h3>Pathao Ltd.</h3>
+
+                                    <span class="journey-date">
+                                        2025 – 2026
+                                    </span>
+
+                                </div>
+
+                                <h4>
+                                    Senior Executive —
+                                    Business Intelligence Analyst
+                                </h4>
+
+                                <p class="journey-subtitle">
+                                    Strategy & Growth | Food Operations
+                                </p>
+
+                                <p class="journey-description">
+                                    Analyzed customer behaviour,
+                                    campaign performance and operational
+                                    KPIs to support data-driven strategic
+                                    decisions. Conducted customer retention,
+                                    churn, segmentation and conversion
+                                    funnel analysis.
+                                </p>
+
+                                <div class="journey-tags">
+
+                                    <span>SQL</span>
+                                    <span>BigQuery</span>
+                                    <span>Excel</span>
+                                    <span>Looker Studio</span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                        <!-- Mediusware -->
+
+                        <article class="journey-card">
+
+                            <img
+                                src="assets/images/experience/mediusware.ico"
+                                class="journey-logo"
+                                alt=""
+                                loading="lazy">
+
+                            <div class="journey-details">
+
+                                <div class="journey-card-header">
+
+                                    <h3>Mediusware Ltd.</h3>
+
+                                    <span class="journey-date">
+                                        2024
+                                    </span>
+
+                                </div>
+
+                                <h4>Junior Software Engineer</h4>
+
+                                <p class="journey-description">
+                                    Developed and maintained backend
+                                    functionality using Laravel and PHP.
+                                    Integrated generative AI and social
+                                    media APIs and resolved backend issues.
+                                </p>
+
+                                <div class="journey-tags">
+
+                                    <span>PHP</span>
+                                    <span>Laravel</span>
+                                    <span>REST APIs</span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                        <!-- Student Tutor -->
+
+                        <article class="journey-card">
+
+                            <img
+                                src="assets/images/experience/brac.png"
+                                class="journey-logo"
+                                alt=""
+                                loading="lazy">
+
+                            <div class="journey-details">
+
+                                <div class="journey-card-header">
+
+                                    <h3>BRAC University</h3>
+
+                                    <span class="journey-date">
+                                        2023
+                                    </span>
+
+                                </div>
+
+                                <h4>Student Tutor</h4>
+
+                                <p class="journey-description">
+                                    Assisted undergraduate students in
+                                    programming and statistics, helping
+                                    them understand technical concepts
+                                    and develop problem-solving skills.
+                                </p>
+
+                                <div class="journey-tags">
+
+                                    <span>CSE110</span>
+                                    <span>STA201</span>
+                                    <span>Teaching</span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- EDUCATION PANEL -->
+
+                    <div class="journey-panel"
+                        id="education-panel"
+                        role="tabpanel"
+                        aria-labelledby="education-tab">
+
+                        <!-- University of Windsor -->
+
+                        <article class="journey-card">
+
+                            <img
+                                src="assets/images/experience/windor.png"
+                                class="journey-logo"
+                                alt=""
+                                loading="lazy">
+
+                            <div class="journey-details">
+
+                                <div class="journey-card-header">
+
+                                    <h3>University of Windsor</h3>
+
+                                    <span class="journey-date">
+                                        2026 – Present
+                                    </span>
+
+                                </div>
+
+                                <h4>Master of Applied Computing</h4>
+
+                                <p class="journey-subtitle">
+                                    Windsor, Ontario, Canada
+                                </p>
+
+                                <p class="journey-description">
+                                    Graduate studies focusing on machine
+                                    learning, algorithms, advanced software
+                                    engineering and applied computing.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                        <!-- BRAC University -->
+
+                        <article class="journey-card">
+
+                            <img
+                                src="assets/images/experience/brac.png"
+                                class="journey-logo"
+                                alt=""
+                                loading="lazy">
+
+                            <div class="journey-details">
+
+                                <div class="journey-card-header">
+
+                                    <h3>BRAC University</h3>
+
+                                    <span class="journey-date">
+                                        Graduated 2024
+                                    </span>
+
+                                </div>
+
+                                <h4>
+                                    BSc in Computer Science and Engineering
+                                </h4>
+
+                                <p class="journey-subtitle">
+                                    Dhaka, Bangladesh
+                                </p>
+
+                                <p class="journey-description">
+                                    <strong>CGPA: 3.75 / 4.00</strong>
+                                </p>
+
+                                <p class="journey-description">
+                                    Thesis: Few-Shot Learning for
+                                    Retinal Disease Classification.
+                                </p>
+
+                                <div class="journey-tags">
+
+                                    <span>VC List × 1</span>
+                                    <span>Dean's List × 3</span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
                 </div>
-                <p class="text-md text-left tracking-tight">
-                  Worked as a Laravel/PHP developer to resolved various backend issues. Integrated multiple APIs
-                  including ChatGPT, Gemini, Facebook, and Twitter.
+
+            </div>
+
+            <!-- Resume -->
+
+            <div class="journey-resume">
+
+                <a href="assets/documents/resume.pdf"
+                    class="v2-button v2-button-secondary"
+                      target="_blank"
+                    download>
+
+                    Download Resume &darr;
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================== -->
+<!-- TECHNICAL SKILLS               -->
+<!-- ============================== -->
+
+<section id="skills" tabindex="-1"
+    class="portfolio-skills v2-section">
+
+    <div class="v2-container">
+
+        <div class="skills-container">
+
+            <!-- Section Heading -->
+
+            <div class="skills-heading revealup">
+
+                <h2 class="v2-heading">Technical Skills</h2>
+
+                <p>Technologies and tools I work with</p>
+
+            </div>
+
+
+            <!-- Core Technologies -->
+
+            <h3 class="skills-core-title revealup">
+                Core Technologies
+            </h3>
+
+            <div class="skills-core-grid">
+
+                <!-- Python -->
+
+                <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/python.svg"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>Python</h4>
+
+                </div>
+
+
+                <!-- SQL -->
+
+                <div class="core-skill revealup">
+
+                    <svg class="core-skill-icon sql-icon"
+                        viewBox="0 0 64 64"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        aria-hidden="true">
+
+                        <ellipse cx="32" cy="13"
+                            rx="22" ry="9"/>
+
+                        <path d="M10 13v38
+                            c0 5 10 9 22 9
+                            s22-4 22-9V13"/>
+
+                        <path d="M10 26
+                            c0 5 10 9 22 9
+                            s22-4 22-9"/>
+
+                        <path d="M10 39
+                            c0 5 10 9 22 9
+                            s22-4 22-9"/>
+
+                    </svg>
+
+                    <h4>SQL</h4>
+
+                </div>
+
+
+                <!-- TensorFlow -->
+
+                <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/tensorflow.png"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>TensorFlow</h4>
+
+                </div>
+
+                                  <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/excel.webp"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>Excel</h4>
+
+                </div>
+                <!-- BigQuery -->
+
+                <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/bigquery.svg"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>BigQuery</h4>
+
+                </div>
+
+
+
+                <!-- Tableau -->
+
+                <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/tableau.webp"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>Tableau</h4>
+
+                </div>
+
+                <!-- Scikit-learn -->
+
+                <!-- <div class="core-skill revealup">
+
+                    <img
+                        src="assets/icons/skills/scikit-learn.svg"
+                        class="core-skill-icon"
+                        alt=""
+                        loading="lazy">
+
+                    <h4>Scikit-learn</h4>
+
+                </div> -->
+
+            </div>
+
+
+            <!-- Supporting Skills -->
+
+            <div class="skills-supporting">
+
+
+                <!-- Data Analytics -->
+
+                <div class="skill-category revealup">
+
+                    <h3>Data Analytics & Visualization</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Looker Studio</span>
+                        <span>Matplotlib</span>
+                        <span>Power BI</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Machine Learning -->
+
+                <div class="skill-category revealup">
+
+                    <h3>Machine Learning & AI</h3>
+
+                    <div class="skill-tags">
+
+                        <span>scikit-learn</span>
+                        <!-- <span>Neural Networks</span> -->
+                        <span>Deep Learning</span>
+                        <span>NLP</span>
+                        <span>Computer Vision</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Software Engineering -->
+
+                <div class="skill-category revealup">
+
+                    <h3>Software Engineering</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Java</span>
+                        <span>PHP</span>
+                        <span>Laravel</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Tailwind CSS</span>
+                        <span>MySQL</span>
+                        <span>REST APIs</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Development Tools -->
+
+                <div class="skill-category revealup">
+
+                    <h3>Development Tools</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Jupyter Notebook</span>
+                        <span>Google Colab</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED PROJECTS -->
+
+<section id="projects" tabindex="-1"
+    class="portfolio-projects v2-section">
+
+    <div class="v2-container">
+
+        <div class="projects-container">
+
+            <!-- Section Heading -->
+
+            <div class="projects-heading revealup">
+
+                <h2 class="v2-heading">
+                    Featured Projects
+                </h2>
+
+                <p>
+                    Solving real-world problems through
+                    data, machine learning and technology.
                 </p>
-              </div>
 
-              <div class="flex mx-auto md:mx-0">
-                <a href="./Nafis Noor Nabil CV.pdf" download class="btn tracking-wide">Download Resume</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Panel 2: Education -->
-
-
-
-          <div class="flex flex-col hidden md:py-28 py-2 md:flex-row md:space-x-7 panel panel-2 justify-center">
-            
-            
-            <div class="flex flex-col items-center md:items-start space-y-2"> 
-            <img src="./images/experience/windor.png" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                <div class="flex flex-col items-left">
-                    <h3 class="text-xl font-semibold text-center md:text-left">
-                        <b class="text-violet-800">2026-Present</b> | University of Windsor
-                    </h3>
-                    <p class="max-w-md text-center text-gray-600 text-base md:text-left">
-                        Master of Applied Computing
-                    </p>
-                </div>
             </div>
 
-            <div class="flex flex-col items-center md:items-start space-y-2">
-            <img src="./images/experience/brac.png" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                <div class="flex flex-col items-left">
-                    <h3 class="text-xl font-semibold text-center md:text-left">
-                        <b class="text-violet-800">2024</b> | BRAC University
-                    </h3>
-                    <p class="max-w-md text-center text-gray-600 text-base md:text-left">
-                        Bachelor of Science in Computer Science
-                    </p>
-                </div>
+            <!-- Dynamically Generated Project Cards -->
+
+            <div class="projects-grid"
+                data-project-grid="featured">
+
             </div>
 
+            <p class="projects-status" data-project-status aria-live="polite">Loading projects...</p>
 
+            <noscript>
+                Please enable JavaScript to view my projects.
+            </noscript>
 
-            <div class="flex flex-col items-center md:items-start space-y-2">
-            <img src="./images/experience/drmc.png" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                <div class="flex flex-col items-left">
-                    <h3 class="text-xl font-semibold text-center md:text-left">
-                        <b class="text-violet-800">2019</b> | Dhaka Residential Model College
-                    </h3>
-                    <p class="max-w-md text-center text-gray-600 text-base md:text-left">
-                        Higher Secondary Certificate
-                    </p>
-                </div>
+            <!-- View All Projects -->
+
+            <div class="projects-more revealup">
+
+                <a href="projects.html"
+                    class="v2-button">
+
+                    View All Projects &rarr;
+
+                </a>
+
             </div>
 
-
-
-            <div class="flex flex-col items-center md:items-start space-y-2">
-            <img src="./images/experience/drmc.png" class="w-10 h-10 mt-14 md:mt-0" alt="">
-                <div class="flex flex-col items-left">
-                    <h3 class="text-xl font-semibold text-center md:text-left">
-                        <b class="text-violet-800">2017</b> | Dhaka Residential Model College
-                    </h3>
-                    <p class="max-w-md text-center text-gray-600 text-base md:text-left">
-                        Secondary School Certificate
-                    </p>
-                </div>
-            </div>
-
-          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ============================== -->
-    <!-- CONTACT FORM                   -->
-    <!-- ============================== -->
-    <section class="bg-slate-100 py-16">
-      <div class="section-container font-poppins space-y-2">
-        <h1 class="text-4xl font-bold text-[#4831D4]">Send me a message!</h1>
-        <p class="text-[#3D155F]">Got a question or proposal, or just want to say hello? Go ahead.</p>
-      </div>
+    </div>
 
-      <form action="">
-        <div class="max-w-3xl mx-auto space-y-10 text-center font-poppins px-10 flex flex-col">
-          <div class="flex md:flex-row flex-col items-center md:justify-between space-y-6 md:space-y-0">
-            <div class="flex flex-col md:text-left text-center space-y-4 w-1/3">
-              <p>Name</p>
-              <input name="name" type="text"
-                class="border-b py-2 focus:outline-none focus:border-[#4831D4] md:placeholder:text-left placeholder:text-center bg-transparent placeholder:text-base focus:placeholder:text-transparent"
-                placeholder="Enter Your Name">
-            </div>
+</section>
 
-            <div class="flex flex-col md:text-left text-center space-y-4 w-1/3">
-              <p>Email</p>
-              <input name="email" type="text"
-                class="border-b py-2 focus:outline-none focus:border-[#4831D4] md:placeholder:text-left placeholder:text-center placeholder:text-base focus:placeholder:text-transparent bg-transparent"
-                placeholder="Enter Your Email">
-            </div>
-          </div>
-
-          <div class="flex flex-col md:text-left text-center space-y-4">
-            <p>Message</p>
-            <input type="text" name="message"
-              class="border-b py-2 focus:outline-none focus:border-[#4831D4] md:placeholder:text-left placeholder:text-center placeholder:text-base bg-transparent w-full focus:placeholder:text-transparent"
-              placeholder="Enter Your Message">
-          </div>
-
-          <button type="submit" name="submit"
-            class="px-10 py-2 tracking-wide uppercase border-2 border-black hover:bg-[#4831D4] hover:border-[#4831D4] hover:text-white duration-200">
-            Send
-          </button>
-        </div>
-      </form>
-    </section>
-
-    <!-- ============================== -->
-    <!-- ARTWORK                        -->
-    <!-- ============================== -->
+    <!-- ARTWORK -->
     <section>
       <div id="artwork" class="container art font-nunito max-w-6xl mx-auto my-32 px-6 text-slate-800 md:px-0">
 
         <div class="flex justify-center mb-20 md:justify-between">
-          <h2 class="text-2xl text-center uppercase md:text-3xl md:text-left">My Artwork</h2>
-          <a href="Image Gallery.html" target="_blank">
-            <button class="hidden btn md:block">See More</button>
+<div class="text-center md:text-left">
+
+    <p class="about-label">BEYOND TECHNOLOGY</p>
+
+    <h2 class="text-2xl text-center uppercase md:text-3xl md:text-left">
+        My Artwork
+    </h2>
+
+</div>
+          <a href="gallery.html" target="_blank" rel="noopener noreferrer">
+            <button class="hidden btn md:block">View Full Gallery</button>
           </a>
         </div>
 
         <!-- Row 1 -->
         <div class="flex flex-col justify-between w-full space-y-6 text-xl text-white uppercase md:flex-row md:space-y-0 md:space-x-8 revealup">
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/1.jpg" alt="The Joker" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/1.jpg" alt="The Joker" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/1.jpg" alt="The Joker" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/1.jpg" alt="The Joker" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">The Joker</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/14.jpg" alt="Batman" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/14.jpg" alt="Batman" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/14.jpg" alt="Batman" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/14.jpg" alt="Batman" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Batman</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/3.jpg" alt="Arkham Knight" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/3.jpg" alt="Arkham Knight" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/3.jpg" alt="Arkham Knight" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/3.jpg" alt="Arkham Knight" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Arkham Knight</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/16.jpg" alt="Doggo" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/16.jpg" alt="Doggo" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/16.jpg" alt="Doggo" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/16.jpg" alt="Doggo" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
-            <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Doggo</h5>
+            <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Golden</h5>
           </div>
         </div>
 
         <!-- Row 2 -->
         <div class="flex flex-col justify-between mt-10 w-full space-y-6 text-xl text-white uppercase md:flex-row md:space-y-0 md:space-x-8 revealup">
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/5.jpg" alt="Spider Man" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/5.jpg" alt="Spider Man" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/5.jpg" alt="Spider Man" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/5.jpg" alt="Spider Man" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Spider Man</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/15.jpg" alt="Miles Morales" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/15.jpg" alt="Miles Morales" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/15.jpg" alt="Miles Morales" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/15.jpg" alt="Miles Morales" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Miles Morales</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/8.jpg" alt="Doctor Strange" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/8.jpg" alt="Doctor Strange" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/8.jpg" alt="Doctor Strange" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/8.jpg" alt="Doctor Strange" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Doctor Strange</h5>
           </div>
 
           <div class="group relative overflow-hidden md:w-1/4">
-            <img src="./pics/9.jpg" alt="Moon Knight" class="hidden w-full duration-300 md:block group-hover:scale-105">
-            <img src="./pics/9.jpg" alt="Moon Knight" class="w-full duration-200 md:hidden">
+            <img src="assets/images/artwork/9.jpg" alt="Moon Knight" class="hidden w-full duration-300 md:block group-hover:scale-105">
+            <img src="assets/images/artwork/9.jpg" alt="Moon Knight" class="w-full duration-200 md:hidden">
             <div class="absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-transparent group-hover:to-transparent"></div>
             <h5 class="absolute px-6 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:text-transparent">Moon Knight</h5>
           </div>
@@ -560,43 +944,197 @@ and data analysis. Currently pursuing a Master of Applied Computing at the Unive
       </div>
     </section>
 
-    <!-- ============================== -->
-    <!-- FOOTER / CONTACT               -->
-    <!-- ============================== -->
-    <footer id="contact" class="bg-[#002A34]">
-      <div class="max-w-6xl mx-auto text-center font-nunito font-bold text-white px-10 pt-16 pb-16">
-        <div class="flex flex-col justify-center space-y-6">
-          <h1 class="uppercase">Contact Me</h1>
+    <!-- FOOTER / CONTACT -->
 
-          <div class="flex flex-row justify-center items-center space-x-16 py-6 pb-6">
-            <a href="https://www.instagram.com/nafis_noor_nabil/" target="_blank"
-              class="bg-slate-300 md:p-4 p-2 hover:bg-white hover:shadow-sm duration-300 hover:shadow-white rounded-full">
-              <img src="./images/socials/insta.webp" class="md:w-8 w-5" alt="Instagram">
-            </a>
-            <a href="https://www.linkedin.com/in/nafis-noor-nabil-8581a9204/" target="_blank"
-              class="bg-slate-300 md:p-4 p-2 hover:bg-white hover:shadow-sm duration-300 hover:shadow-white rounded-full">
-              <img src="./images/socials/linked.svg" class="md:w-8 w-5" alt="LinkedIn">
-            </a>
-            <a href="https://github.com/NafisNoorNabil" target="_blank"
-              class="bg-slate-300 md:p-4 p-2 hover:bg-white hover:shadow-sm duration-300 hover:shadow-white rounded-full">
-              <img src="./images/socials/git.svg" class="md:w-8 w-5" alt="GitHub">
-            </a>
-          </div>
+<!-- =================================
+     CONTACT & FOOTER
+================================== -->
 
-          <hr>
+<footer id="contact" tabindex="-1"
+    class="portfolio-contact"
+    aria-labelledby="contact-heading">
 
-          <div class="flex md:flex-row flex-col justify-between items-center space-y-4 md:space-y-0 my-auto">
-            <p class="text-xs text-slate-500">© NAFIS NOOR NABIL, 2023</p>
-            <div class="flex flex-row space-x-2">
-              <p class="text-sm text-slate-400">Made with</p>
-              <img src="./images/skill/html.png" class="w-4" alt="HTML">
-              <img src="./images/skill/tailwind.png" class="w-6 h-4" alt="Tailwind">
-              <img src="./images/skill/js.svg" class="w-4" alt="JavaScript">
+    <div class="v2-container">
+
+        <div class="contact-container">
+
+            <div class="contact-content revealup">
+
+                <!-- Heading -->
+
+                <p class="contact-label">GET IN TOUCH</p>
+
+                <h2 id="contact-heading" class="v2-heading">
+                    Let's Connect
+                </h2>
+
+                <p class="contact-description">
+                    I'm open to co-op opportunities, collaborations
+                    and conversations about data analytics,
+                    machine learning and technology.
+                </p>
+
+
+                <!-- Location -->
+
+                <p class="contact-location">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        aria-hidden="true">
+
+                        <path d="M20 10c0 6-8 11-8 11S4 16 4 10
+                            a8 8 0 1 1 16 0Z"/>
+
+                        <circle cx="12" cy="10" r="3"/>
+
+                    </svg>
+
+                    Windsor, Ontario, Canada
+
+                </p>
+
+
+                <!-- Contact Buttons -->
+
+                <!-- <div class="contact-actions">
+
+                    <a href="mailto:nafisnoornabil29@gmail.com"
+                        class="v2-button contact-primary">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true">
+
+                            <rect x="3" y="5"
+                                width="18" height="14" rx="2"/>
+
+                            <path d="m3 6 9 7 9-7"/>
+
+                        </svg>
+
+                        Email Me
+
+                    </a> -->
+
+<!-- 
+                    <a href="assets/documents/resume.pdf"
+                        class="v2-button contact-secondary"
+                        download="Nafis-Noor-Nabil-Resume.pdf"
+                        target="_blank">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true">
+
+                            <path d="M12 3v12m-5-5 5 5 5-5
+                                M4 16v4h16v-4"/>
+
+                        </svg>
+
+                        Resume
+
+                    </a> -->
+
+                </div>
+
+
+                <!-- Social Links -->
+
+                <div class="contact-socials">
+
+                    <a href="https://www.linkedin.com/in/nafis-noor-nabil-8581a9204/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+
+                        <img src="assets/icons/socials/linked.svg"
+                            alt="" width="24" height="24">
+
+                    </a>
+
+
+                    <a href="https://github.com/NafisNoorNabil"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub">
+
+                        <img src="assets/icons/socials/git.svg"
+                            alt="" width="24" height="24">
+
+                    </a>
+
+
+                    <a href="mailto:nafisnoornabil29@gmail.com"
+                        aria-label="Email">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            aria-hidden="true">
+
+                            <rect x="3" y="5"
+                                width="18" height="14" rx="2"/>
+
+                            <path d="m3 6 9 7 9-7"/>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
             </div>
-          </div>
+
+
+            <!-- Footer Bottom -->
+
+            <div class="contact-footer">
+
+                <p class="footer-credit">
+                    Designed &amp; Developed by Nafis Noor Nabil
+                </p>
+
+                <p class="footer-copyright">
+                    &copy; <span id="copyright-year">2026</span>
+                    Nafis Noor Nabil
+                </p>
+
+                <a href="#top" class="back-to-top">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true">
+
+                        <path d="M12 19V5m-7 7 7-7 7 7"/>
+
+                    </svg>
+
+                    Back to Top
+
+                </a>
+
+            </div>
+
         </div>
-      </div>
-    </footer>
+
+    </div>
+
+</footer>
+
 
   </div>
 </body>
